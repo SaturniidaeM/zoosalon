@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-labelledby="t d">
+  <title id="t">Карточка салона: кошка Мура</title>
+  <desc id="d">Линогравюра: голова кошки с усами на бумажной арке, жёлтый фон.</desc>
+
+  <defs>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <clipPath id="arch">
+      <path d="M96 880V430A304 304 0 0 1 704 430V880Z"/>
+    </clipPath>
+  </defs>
+
+  <rect width="800" height="1000" fill="#E0A73F"/>
+  <path d="M96 880V430A304 304 0 0 1 704 430V880Z" fill="#F2EBDD"/>
+  <path d="M96 880V430A304 304 0 0 1 704 430V880" fill="none" stroke="#1B2420" stroke-width="2" opacity="0.45"/>
+
+  <g clip-path="url(#arch)">
+    <text x="400" y="204" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"
+          font-size="30" letter-spacing="12" fill="#1B2420" opacity="0.75">ФЁН</text>
+    <text x="400" y="236" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif"
+          font-size="12" letter-spacing="6" fill="#1B2420" opacity="0.42">КАРТОЧКА 03 · КОШКА</text>
+
+    <!-- корпус -->
+    <path d="M252 880C258 748 312 668 400 668 488 668 542 748 548 880Z" fill="#1B2420"/>
+
+    <!-- уши -->
+    <path d="M266 420 228 190 380 340Z" fill="#1B2420"/>
+    <path d="M534 420 572 190 420 340Z" fill="#1B2420"/>
+
+    <!-- голова -->
+    <path d="M400 330C486 330 546 392 556 486 566 580 520 672 400 690 280 672 234 580 244 486 254 392 314 330 400 330Z"
+          fill="#1B2420"/>
+
+    <!-- внутренняя часть уха -->
+    <path d="M282 386 262 232 348 322Z" fill="#F2EBDD" opacity="0.9"/>
+    <path d="M518 386 538 232 452 322Z" fill="#F2EBDD" opacity="0.9"/>
+
+    <!-- морда -->
+    <path d="M400 520C440 520 470 556 470 598 470 650 438 686 400 686 362 686 330 650 330 598 330 556 360 520 400 520Z"
+          fill="#F2EBDD"/>
+
+    <!-- глаза -->
+    <ellipse cx="328" cy="438" rx="28" ry="20" fill="#F2EBDD"/>
+    <ellipse cx="472" cy="438" rx="28" ry="20" fill="#F2EBDD"/>
+    <ellipse cx="328" cy="438" rx="6.5" ry="16" fill="#1B2420"/>
+    <ellipse cx="472" cy="438" rx="6.5" ry="16" fill="#1B2420"/>
+    <circle cx="332" cy="430" r="2.4" fill="#F2EBDD"/>
+    <circle cx="476" cy="430" r="2.4" fill="#F2EBDD"/>
+
+    <!-- нос и пасть -->
+    <path d="M400 562 424 586C428 592 424 600 414 600H386C376 600 372 592 376 586Z" fill="#1B2420"/>
+    <path d="M400 600V618M400 618C390 630 378 632 370 628M400 618C410 630 422 632 430 628"
+          fill="none" stroke="#1B2420" stroke-width="6" stroke-linecap="round"/>
+
+    <!-- усы -->
+    <g fill="none" stroke="#1B2420" stroke-width="4" stroke-linecap="round" opacity="0.8">
+      <path d="M356 602C330 594 306 592 288 596"/>
+      <path d="M356 624C330 626 306 632 292 640"/>
+      <path d="M444 602C470 594 494 592 512 596"/>
+      <path d="M444 624C470 626 494 632 508 640"/>
+    </g>
+
+    <rect width="800" height="1000" filter="url(#grain)" opacity="0.07" style="mix-blend-mode:multiply"/>
+  </g>
+
+  <text x="96" y="936" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#1B2420">40 мин</text>
+  <text x="704" y="936" text-anchor="end" font-family="'Segoe UI', Arial, sans-serif" font-size="12"
+        letter-spacing="4" fill="#1B2420" opacity="0.65">ЭКСПРЕСС · 2021</text>
+  <text x="96" y="962" font-family="'Segoe UI', Arial, sans-serif" font-size="11" letter-spacing="3"
+        fill="#1B2420" opacity="0.45">ЗООСАЛОН НА ПОКРОВКЕ, 27</text>
+</svg>
